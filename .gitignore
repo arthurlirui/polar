@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+# dataset images are stored outside the repo (see README)
+derived_512/
+data/
